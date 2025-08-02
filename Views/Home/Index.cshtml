@@ -1,0 +1,26 @@
+﻿@model Tuple<PropertyEncapsulation.Models.Book, PropertyEncapsulation.Models.Customer>
+
+@{
+    ViewData["Title"] = "Home Page";
+    ViewBag.Title = "Mine";
+
+    var book = Model.Item1;
+    var customer = Model.Item2;
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+</div>
+
+<h2>Book Details</h2>
+<p><strong>ID:</strong> @book.Id</p>
+<p><strong>Title:</strong> @book.Title</p>
+<p><strong>Author:</strong> @book.Author</p>
+
+<hr />
+
+<h2>Customer Details</h2>
+<p><strong>Full Name:</strong> @customer.FullName</p>
+<p><strong>Title:</strong> @customer.Title</p>
+<p><strong>Email:</strong> @customer.Email</p>
